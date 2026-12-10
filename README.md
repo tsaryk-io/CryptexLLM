@@ -1,3 +1,25 @@
+# CryptexLLM: How LLM Generalizability Forecasts High Volatility
+
+**Published at the 2025 IEEE International Conference on eScience (eScience), pp. 361–362.**
+
+L. Rao, M. Tsaryk, A. Benhnini, I. Raicu · Illinois Institute of Technology and Fordham University
+
+[Paper (PDF)](https://datasys.cs.iit.edu/publications/2025_eScience-cryptexllm-paper.pdf) · [Poster (PDF)](https://datasys.cs.iit.edu/publications/2025_eScience-cryptexllm-poster.pdf)
+
+### Citation
+
+```bibtex
+@inproceedings{rao2025cryptexllm,
+  title={CryptexLLM: How LLM Generalizability Forecasts High Volatility},
+  author={Rao, Logan and Tsaryk, Mary and Benhnini, Anwar and Raicu, Ioan},
+  booktitle={2025 IEEE International Conference on eScience (eScience)},
+  pages={361--362},
+  year={2025}
+}
+```
+
+---
+
 <div align="center">
   <h2><b>Time-LLM for Cryptocurrency Price Prediction</b></h2>
 </div>
